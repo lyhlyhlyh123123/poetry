@@ -36,6 +36,10 @@ Thumbs.db
 runs/
 exports/
 
+# Prompt assets
+templates/prompts/*.txt
+!templates/prompts/README.md
+
 # Large or private assets
 assets/fonts/*.ttf
 assets/fonts/*.ttc

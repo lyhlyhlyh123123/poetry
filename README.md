@@ -34,9 +34,9 @@
 
 ## 提示词模板
 
-所有核心提示词模板都放在 `templates/prompts/` 下，可直接编辑。
+项目运行依赖 `templates/prompts/` 目录下的本地提示词文件，但这些提示词属于私有资产，默认不提交到仓库。
 
-当前主要文件：
+仓库只保留提示词目录说明文件，你需要在本地自行准备以下文件：
 - `deepseek_quote_system.txt`
 - `deepseek_manual_quote_user.txt`
 - `tts_script_template.txt`
