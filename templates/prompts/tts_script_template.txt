@@ -1,0 +1,3 @@
+{quote}
+出自：{source}
+释义：{annotation}

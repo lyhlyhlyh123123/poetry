@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quote-video"
+version = "0.1.0"
+description = "One-click classical quote video generator"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "Codex" }
+]
+dependencies = [
+  "dashscope>=1.24.6",
+  "httpx>=0.27.0",
+  "pillow>=10.4.0",
+  "pydantic>=2.8.2",
+  "python-dotenv>=1.0.1",
+  "streamlit>=1.37.0",
+  "tenacity>=8.5.0",
+  "typer>=0.12.3",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.2",
+]
+
+[project.scripts]
+quotevid = "quote_video.cli:app"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
