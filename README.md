@@ -29,7 +29,7 @@
 - `python -m quote_video.cli manual-run --quote "..." --source "..."`
 
 示例：
-- `python -m quote_video.cli voice-clone --audio-path E:/vscodeprojects/Poetry/fengyinpeiyin.wav --preferred-name fengyin`
+- `python -m quote_video.cli voice-clone --audio-path path/to/voice.wav --preferred-name fengyin`
 - `python -m quote_video.cli manual-run --quote "行到水穷处，坐看云起时。" --source "王维《终南别业》"`
 
 ## 提示词模板
